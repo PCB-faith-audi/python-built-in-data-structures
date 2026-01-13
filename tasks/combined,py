@@ -1,0 +1,59 @@
+# Combined program with all tasks
+def main():
+    print("=" * 50)
+    print("PYTHON DATA STRUCTURES TASKS")
+    print("=" * 50)
+    
+    # Task 1
+    print("\nTASK 1: List of integers and their sum")
+    print("Enter integers separated by spaces: ")
+    user_input = input("Enter numbers: ")
+    numbers = [int(num) for num in user_input.split()]
+    total = sum(numbers)
+    print(f"List: {numbers}")
+    print(f"Sum: {total}")
+    print("-" * 40)
+    
+    # Task 2
+    print("\nTASK 2: Favorite Books")
+    favorite_books = ("To Kill a Mockingbird", "1984", "The Great Gatsby", 
+                     "Pride and Prejudice", "The Hobbit")
+    print("My favorite books:")
+    for book in favorite_books:
+        print(f"  • {book}")
+    print("-" * 40)
+    
+    # Task 3
+    print("\nTASK 3: Person Information")
+    person = {}
+    person['name'] = input("Enter your name: ")
+    person['age'] = int(input("Enter your age: "))
+    person['favorite_color'] = input("Enter your favorite color: ")
+    print("\nPerson Information:")
+    for key, value in person.items():
+        print(f"  {key}: {value}")
+    print("-" * 40)
+    
+    # Task 4
+    print("\nTASK 4: Sets and Common Elements")
+    print("Enter integers for first set (space separated):")
+    set1 = set(int(x) for x in input("Set 1: ").split())
+    print("Enter integers for second set (space separated):")
+    set2 = set(int(x) for x in input("Set 2: ").split())
+    common = set1.intersection(set2)
+    print(f"\nSet 1: {set1}")
+    print(f"Set 2: {set2}")
+    print(f"Common elements: {common}")
+    print("-" * 40)
+    
+    # Task 5
+    print("\nTASK 5: Words with Odd Character Count")
+    words = ["apple", "banana", "cat", "dog", "elephant", "fox", "giraffe"]
+    odd_words = [word for word in words if len(word) % 2 != 0]
+    print(f"Original words: {words}")
+    print(f"Words with odd character count: {odd_words}")
+    print("=" * 50)
+    print("All tasks completed successfully!")
+
+if __name__ == "__main__":
+    main()
